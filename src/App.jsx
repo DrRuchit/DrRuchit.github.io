@@ -2,6 +2,7 @@ import { MotionConfig } from "framer-motion";
 import Nav from "./components/Nav.jsx";
 import Hero from "./components/Hero.jsx";
 import Glance from "./components/Glance.jsx";
+import Award from "./components/Award.jsx";
 import Story from "./components/Story.jsx";
 import BlueLight from "./components/BlueLight.jsx";
 import TbAudit from "./components/TbAudit.jsx";
@@ -17,6 +18,7 @@ export default function App() {
       <main>
         <Hero />
         <Glance />
+        <Award />
         <Story />
         <div id="research">
           <BlueLight />

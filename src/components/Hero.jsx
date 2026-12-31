@@ -1,8 +1,9 @@
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import DotField from "./DotField.jsx";
+import Laurel from "./Laurel.jsx";
 import { Arrow, ease } from "./motion.jsx";
-import { CV_URL } from "../data.js";
+import { AWARD, CV_URL } from "../data.js";
 
 const line = {
   hidden: { y: "110%" },
@@ -88,6 +89,21 @@ export default function Hero() {
           <motion.div className="frame" style={{ y: yFrame }} aria-hidden="true" />
           <motion.div className="arch" style={{ y: yPortrait }}>
             <img src="/portrait.webp" alt="Portrait of Dr. Ruchit Nawal" width="460" height="460" />
+          </motion.div>
+          <motion.div className="hero-award-pos" style={{ y: yPortrait }}>
+            <motion.a
+              className="hero-award"
+              href="#award"
+              initial={{ opacity: 0, y: 22 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 1, ease, delay: 1.35 }}
+            >
+              <Laurel className="hero-laurel" delay={1.6} />
+              <span>
+                <small>Winner, 2026</small>
+                {AWARD.short}
+              </span>
+            </motion.a>
           </motion.div>
         </motion.div>
       </motion.div>

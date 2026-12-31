@@ -7,7 +7,7 @@ const FILTERS = [
   ["all", "All"],
   ["article", "Articles"],
   ["abstract", "Abstracts"],
-  ["session", "Award sessions"],
+  ["session", "Award papers"],
 ];
 
 function Authors({ list }) {

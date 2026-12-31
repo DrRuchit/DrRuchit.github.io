@@ -54,12 +54,12 @@ export default function TbAudit() {
   const inView = useInView(vizRef, { once: true, margin: "0px 0px -25% 0px" });
 
   return (
-    <section className="section tb" aria-labelledby="tb-title">
+    <section className="section tb" id="tb-audit" aria-labelledby="tb-title">
       <div className="wrap">
         <div className="tb-head">
           <div>
             <Reveal as="p" className="kicker">
-              MD dissertation · H.M. Patel Award session 2026
+              MD dissertation · Winner, H.M. Patel Award 2026
             </Reveal>
             <Reveal as="h2" id="tb-title" delay={0.05}>
               Ninety-two deaths, <em>audited one by one</em>

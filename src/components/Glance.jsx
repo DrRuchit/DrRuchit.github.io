@@ -15,7 +15,7 @@ export default function Glance() {
             viewport={{ once: true, margin: "0px 0px -8% 0px" }}
             transition={{ duration: 0.85, ease, delay: i * 0.08 }}
           >
-            <Counter className="g-num" value={g.value} suffix={g.suffix || ""} />
+            {g.text ? <span className="g-num">{g.text}</span> : <Counter className="g-num" value={g.value} suffix={g.suffix || ""} />}
             <span className="g-label">{g.label}</span>
             <span className="g-sub">{g.sub}</span>
           </motion.div>

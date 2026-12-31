@@ -1,5 +1,6 @@
 // Every fact on the site lives here. Checked against the CV, the published papers
-// (PubMed 42344080; JCDR 2025;19(11)) and the MD dissertation records, November 2026.
+// (PubMed 42344080; JCDR 2025;19(11)), the MD dissertation records and the IAPSMGCCON 2026
+// award certificate, December 2026.
 
 export const SITE_URL = "https://drruchit.github.io/";
 export const CV_URL = "/Dr-Ruchit-Nawal-CV.pdf";
@@ -7,12 +8,25 @@ export const EMAIL_USER = "ruchitnawal03";
 export const EMAIL_DOMAIN = "gmail.com";
 
 export const GLANCE = [
-  { value: 2, label: "H.M. Patel Award sessions", sub: "IAPSM Gujarat Chapter, 2024 and 2026" },
-  { value: 3, label: "Indexed publications", sub: "plus a conference abstract" },
+  { text: "1st", label: "Prize, H.M. Patel Award", sub: "Young Scientist, IAPSM Gujarat 2026" },
+  { value: 3, label: "Indexed publications", sub: "plus one in press and an abstract" },
   { value: 310, label: "Tobacco users screened", sub: "VELscope study, GCRI" },
   { value: 92, label: "TB deaths audited", sub: "nine Tuberculosis Units" },
   { value: 5, suffix: "+", label: "Years in practice", sub: "since internship in 2020" },
 ];
+
+export const AWARD = {
+  short: "H.M. Patel Young Scientist Award",
+  kicker: "Winner · First prize · 2026",
+  paper: "Tuberculosis death epidemiology and its associated risk factors in Ahmedabad district: a TB patient mortality audit",
+  body: "The paper from my MD dissertation, an audit of 92 tuberculosis deaths, won the award at IAPSMGCCON 2026, the 33rd Annual State Conference of the Indian Association of Preventive and Social Medicine, Gujarat Chapter.",
+  path: [
+    { year: 2024, title: "Selected for the award session", where: "VELscope study in tobacco users · IIPH Gandhinagar" },
+    { year: 2026, title: "Won the award", where: "TB patient mortality audit · Parul University, Vadodara · 28 November", won: true },
+  ],
+  portraitAlt: "Dr. Ruchit Nawal holding the Shri H.M. Patel trophy, a bronze figure with open arms in a clear case",
+  certificateAlt: "The certificate of achievement naming Dr. Ruchit Dipakkumar Nawal as winner, beside the trophy",
+};
 
 export const CHAPTERS = [
   {
@@ -62,8 +76,8 @@ export const CHAPTERS = [
     place: "Ahmedabad",
     title: "Community Medicine",
     role: "MD resident · B.J. Medical College, Gujarat University",
-    text: "Three years of MD training in Community Medicine. Two of my studies were chosen for the H.M. Patel Award session of IAPSM's Gujarat Chapter, and my first-author paper was published in the Indian Journal of Community Medicine.",
-    tags: ["Epidemiology", "R and SPSS", "Systematic review", "Qualitative research"],
+    text: "Three years of MD training in Community Medicine. My dissertation, an audit of 92 tuberculosis deaths, went on to win the Shri H.M. Patel Young Scientist Award of IAPSM's Gujarat Chapter, and my first-author paper was published in the Indian Journal of Community Medicine.",
+    tags: ["H.M. Patel Award", "Epidemiology", "R and SPSS", "Systematic review", "Qualitative research"],
   },
   {
     id: "now",
@@ -100,7 +114,7 @@ export const TB = {
     ["Design", "Descriptive mortality audit with complete enumeration"],
     ["Method", "Record review and verbal autopsy, three-delays framework"],
     ["Guides", "Prof. A. Bhagyalaxmi (guide) and Dr. Parimal Patel (co-guide)"],
-    ["Presented", "IAPSMGC CON 2026, Parul University, Vadodara · 26–28 Nov"],
+    ["Recognition", "Winner, Shri H.M. Patel Young Scientist Award, IAPSMGCCON 2026"],
   ],
 };
 
@@ -130,6 +144,15 @@ export const PUBS = [
     links: [{ label: "DOI", href: "https://doi.org/10.7860/JCDR/2025/81348.21969" }],
   },
   {
+    id: "jors",
+    type: "article",
+    label: "Journal article",
+    badge: "In press",
+    title: "Correlation of daily pad usage with ICIQ-UI SF scores following robot-assisted radical prostatectomy: a tertiary centre study",
+    note: "Co-author. Accepted for publication on 18 December 2026.",
+    venue: "Journal of Robotic Surgery, Springer Nature",
+  },
+  {
     id: "healthline",
     type: "article",
     label: "Journal article",
@@ -149,11 +172,12 @@ export const PUBS = [
   {
     id: "hmp26",
     type: "session",
-    label: "H.M. Patel Award session",
+    label: "Award-winning paper",
     year: 2026,
-    badge: "MD dissertation",
+    badge: "Winner, first prize",
     title: "Tuberculosis death epidemiology and its associated risk factors in Ahmedabad district: a TB patient mortality audit",
-    venue: "IAPSMGC CON 2026, Parul University, Vadodara · 26–28 November 2026",
+    note: "Shri H.M. Patel Young Scientist Award. MD dissertation, B.J. Medical College, Ahmedabad.",
+    venue: "IAPSMGCCON 2026, 33rd Annual State Conference of IAPSM Gujarat Chapter, Parul University, Vadodara · 27–28 November 2026",
   },
   {
     id: "hmp24",
@@ -166,9 +190,9 @@ export const PUBS = [
 ];
 
 export const AWARDS = [
+  { icon: "laurel", top: true, title: "Shri H.M. Patel Young Scientist Award", text: "Winner, first prize, 2026. H.M. Patel Paper Presentation at the IAPSM Gujarat Chapter state conference, for the TB mortality audit." },
   { icon: "medal", title: "Best Medical Officer", text: "Zero maternal and infant deaths in the PHC Rangpur area. Commissionerate, Government of Gujarat." },
   { icon: "shield", title: "COVID Warrior", text: "Citation from the Taluka Health Officer, Chhota Udepur." },
-  { icon: "star", title: "Two H.M. Patel Award sessions", text: "IAPSM Gujarat Chapter: 2024 at IIPH Gandhinagar, 2026 at Parul University." },
 ];
 
 export const EDUCATION = [

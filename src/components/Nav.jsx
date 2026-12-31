@@ -4,6 +4,7 @@ import { CV_URL } from "../data.js";
 import { ease } from "./motion.jsx";
 
 const LINKS = [
+  ["Award", "#award"],
   ["Story", "#story"],
   ["Research", "#research"],
   ["Publications", "#publications"],

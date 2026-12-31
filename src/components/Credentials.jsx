@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import Laurel from "./Laurel.jsx";
 import { Reveal, ease } from "./motion.jsx";
 import { AWARDS, EDUCATION, REGISTRATION, SKILLS } from "../data.js";
 
@@ -15,7 +16,6 @@ const ICONS = {
       <path d="M8.5 12l2.5 2.5 4.5-5" />
     </>
   ),
-  star: <path d="M12 2.5l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.3l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" />,
 };
 
 export default function Credentials() {
@@ -35,16 +35,20 @@ export default function Credentials() {
           {AWARDS.map((a, i) => (
             <motion.div
               key={a.title}
-              className="award"
+              className={"award" + (a.top ? " award-top" : "")}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "0px 0px -10% 0px" }}
               transition={{ duration: 0.85, ease, delay: i * 0.1 }}
             >
               <span className="ic" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-                  {ICONS[a.icon]}
-                </svg>
+                {a.icon === "laurel" ? (
+                  <Laurel delay={0.3} />
+                ) : (
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                    {ICONS[a.icon]}
+                  </svg>
+                )}
               </span>
               <h3>{a.title}</h3>
               <p>{a.text}</p>
